@@ -1,0 +1,20 @@
+﻿@model Login
+
+
+<div>
+
+    <form method="post" asp-action="Login" asp-controller="Login">
+
+        <label>Email</label>
+        <input asp-for="Email" />
+
+
+        <label>Password</label>
+        <input asp-for="Password" type="password" />
+
+        <button type="submit" class="btn btn-primary">login</button>
+
+
+    </form>
+
+</div>
