@@ -15,6 +15,7 @@ namespace LoginDemo_Using_EF.Data
 
         public DbSet<Login> Login { get; set; }
 
+        public DbSet<Register> Register { get; set; }
 
 
     }
