@@ -1,0 +1,22 @@
+﻿@model LoginDemo_Using_EF.Models.Register
+
+<h2>Registeration Page </h2>
+
+<div class="Conatiner">
+
+    <form method="post" asp-action="RegisterUser" asp-controller="Register">
+
+        <label asp-for="UserName">User Name</label>
+        <input  asp-for="UserName" />
+
+        <label asp-for="Email">Email</label>
+        <input asp-for="Email" />
+
+        <label asp-for="Password">Password</label>
+        <input asp-for="Password" type="password" />
+
+        <button type="submit" class="btn btn-primary">Register</button>
+    </form>
+
+
+</div>

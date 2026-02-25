@@ -8,11 +8,16 @@ var builder = WebApplication.CreateBuilder(args);
 // Add services to the container.
 builder.Services.AddControllersWithViews();
 
-var conn = builder.Configuration.GetConnectionString("DefaultConnection");
-builder.Services.AddDbContext<ApplicationDBContext>(op => op.UseSqlServer(conn));
+//var conn = builder.Configuration.GetConnectionString("DefaultConnection");
+//builder.Services.AddDbContext<ApplicationDBContext>(op => op.UseSqlServer(conn));
+
+builder.Services.AddDbContext<ApplicationDBContext>(op => op.UseSqlServer(builder
+    .Configuration.GetConnectionString("DefaultConnection")));
 
 builder.Services.AddScoped<ILoginRepository, LoginRepository>();
 builder.Services.AddScoped<ILoginService, LoginService>();
+builder.Services.AddScoped<IRegisterrepository, Registerrepository>();
+builder.Services.AddScoped<IRegisterService, RegisterService>();
 
 var app = builder.Build();
 
